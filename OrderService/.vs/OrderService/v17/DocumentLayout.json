@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Sumit\\projects\\kafkaTest\\Test\\OrderService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F1388D85-9D40-4FD2-8A31-A1612B479AC1}|OrderService.csproj|d:\\sumit\\projects\\kafkatest\\test\\orderservice\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1388D85-9D40-4FD2-8A31-A1612B479AC1}|OrderService.csproj|solutionrelative:controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1388D85-9D40-4FD2-8A31-A1612B479AC1}|OrderService.csproj|d:\\sumit\\projects\\kafkatest\\test\\orderservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1388D85-9D40-4FD2-8A31-A1612B479AC1}|OrderService.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1388D85-9D40-4FD2-8A31-A1612B479AC1}|OrderService.csproj|d:\\sumit\\projects\\kafkatest\\test\\orderservice\\services\\orderproducerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1388D85-9D40-4FD2-8A31-A1612B479AC1}|OrderService.csproj|solutionrelative:services\\orderproducerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1388D85-9D40-4FD2-8A31-A1612B479AC1}|OrderService.csproj|d:\\sumit\\projects\\kafkatest\\test\\orderservice\\models\\ordercreatedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1388D85-9D40-4FD2-8A31-A1612B479AC1}|OrderService.csproj|solutionrelative:models\\ordercreatedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1388D85-9D40-4FD2-8A31-A1612B479AC1}|OrderService.csproj|d:\\sumit\\projects\\kafkatest\\test\\orderservice\\orderservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F1388D85-9D40-4FD2-8A31-A1612B479AC1}|OrderService.csproj|solutionrelative:orderservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrderProducerService.cs",
+              "DocumentMoniker": "D:\\Sumit\\projects\\kafkaTest\\Test\\OrderService\\Services\\OrderProducerService.cs",
+              "RelativeDocumentMoniker": "Services\\OrderProducerService.cs",
+              "ToolTip": "D:\\Sumit\\projects\\kafkaTest\\Test\\OrderService\\Services\\OrderProducerService.cs",
+              "RelativeToolTip": "Services\\OrderProducerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T18:28:57.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "D:\\Sumit\\projects\\kafkaTest\\Test\\OrderService\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\OrdersController.cs",
+              "ToolTip": "D:\\Sumit\\projects\\kafkaTest\\Test\\OrderService\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAIwBcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T10:39:23.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Sumit\\projects\\kafkaTest\\Test\\OrderService\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Sumit\\projects\\kafkaTest\\Test\\OrderService\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAASwBgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T10:37:25.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrderCreatedEvent.cs",
+              "DocumentMoniker": "D:\\Sumit\\projects\\kafkaTest\\Test\\OrderService\\Models\\OrderCreatedEvent.cs",
+              "RelativeDocumentMoniker": "Models\\OrderCreatedEvent.cs",
+              "ToolTip": "D:\\Sumit\\projects\\kafkaTest\\Test\\OrderService\\Models\\OrderCreatedEvent.cs",
+              "RelativeToolTip": "Models\\OrderCreatedEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T10:36:51.8Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderService",
+              "DocumentMoniker": "D:\\Sumit\\projects\\kafkaTest\\Test\\OrderService\\OrderService.csproj",
+              "RelativeDocumentMoniker": "OrderService.csproj",
+              "ToolTip": "D:\\Sumit\\projects\\kafkaTest\\Test\\OrderService\\OrderService.csproj",
+              "RelativeToolTip": "OrderService.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-17T10:36:25.996Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
